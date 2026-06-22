@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bnk2atqy15ctd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2vjl3"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+corner_detail = 13
+shadow_color = Color(0.30021486, 0.45004958, 0.5714078, 0.6)
+shadow_size = 7
+shadow_offset = Vector2(0, 8)
+
+[node name="Node2D" type="Node2D" unique_id=1830636047]
+
+[node name="Button" type="Button" parent="." unique_id=326281924]
+offset_left = 382.0
+offset_top = 272.0
+offset_right = 760.0
+offset_bottom = 375.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_2vjl3")
+text = "YO MAMA"
